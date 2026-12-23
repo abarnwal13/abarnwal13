@@ -1,6 +1,6 @@
 # Anish Barnwal — Barnwal Builds
 Distributed systems, cloud platforms, and AI agents, explained simply with runnable Java code.
-YouTube: https://www.youtube.com/@barnwalbuilds — 1 long video + 2 Shorts daily.
+YouTube: https://www.youtube.com/@barnwalbuilds
 
 ## Watch + run, by playlist
 - **AI Agents Safely** — [playlist](https://www.youtube.com/playlist?list=PLX5l-jboFFew) · [mcp-service-tools-java](https://github.com/abarnwal13/mcp-service-tools-java): read-only MCP tools, server-side scope, human approval.
